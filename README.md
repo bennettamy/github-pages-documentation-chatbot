@@ -46,7 +46,7 @@ These restrictions are intended to make the assistant a focused documentation he
 ### Out-of-scope question
 
 ![Chatbot interface](screenshots/1.png)
-screenshots/0.png
+
 
 ## Project Scope
 
