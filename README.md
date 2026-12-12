@@ -33,17 +33,21 @@ The chatbot was configured with the following behavioral rules:
 
 These restrictions are intended to make the assistant a focused documentation helper rather than an unrestricted general-purpose AI.
 
-## Testing
 
-Example test scenarios:
+## Demo Screenshots
 
-| Test question | Purpose |
-|---|---|
-| How do I create a GitHub Pages website? | Test relevant questions |
-| How can I change my website's title and description? | Test documentation coverage |
-| How do I create a PostgreSQL database? | Test out-of-scope restrictions |
+### Relevant question 1
 
-*Add screenshots of the actual chatbot responses here.*
+![Relevant question](screenshots/0.png)
+
+### Relevant question 2
+
+![Relevant question](screenshots/2.png)
+
+### Out-of-scope question
+
+![Chatbot interface](screenshots/1.png)
+screenshots/0.png
 
 ## Project Scope
 
